@@ -13,7 +13,7 @@ async def test_update_no_update(hass: HomeAssistant, mock_aquatlantis_client: As
     """Test update."""
     device = create_test_device(
         {
-            "version": 10,
+            "version": "10",
             "firmwareVersion": 10,
             "firmwareName": "testpkey_V10.bin",
             "firmwarePath": "https://example.com/testpkey_V10.bin",
@@ -40,7 +40,7 @@ async def test_update_has_update(hass: HomeAssistant, mock_aquatlantis_client: A
     """Test update sensor with available firmware update."""
     device = create_test_device(
         {
-            "version": 10,
+            "version": "10",
             "firmwareVersion": 11,
             "firmwareName": "testpkey_V11.bin",
             "firmwarePath": "https://example.com/testpkey_V11.bin",
